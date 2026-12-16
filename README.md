@@ -1,4 +1,4 @@
-<img width="1276" height="607" alt="image" src="https://github.com/user-attachments/assets/01a6f741-fa54-4b75-9970-c5adcda0ca25" /># AI-Based ESP32-CAM Pan-Tilt Tracking System
+# AI-Based ESP32-CAM Pan-Tilt Tracking System
 
 An intelligent camera tracking system combining computer vision, wireless video streaming and embedded motion control.
 
