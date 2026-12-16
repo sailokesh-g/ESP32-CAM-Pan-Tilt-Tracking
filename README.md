@@ -1,4 +1,4 @@
-# AI-Based ESP32-CAM Pan-Tilt Tracking System
+<img width="1276" height="607" alt="image" src="https://github.com/user-attachments/assets/01a6f741-fa54-4b75-9970-c5adcda0ca25" /># AI-Based ESP32-CAM Pan-Tilt Tracking System
 
 An intelligent camera tracking system combining computer vision, wireless video streaming and embedded motion control.
 
@@ -117,7 +117,7 @@ requirements.txt
 
 Clone the repository:
 
-    git clone <YOUR_GITHUB_REPOSITORY_URL>
+    git clone https://github.com/sailokesh-g/ESP32-CAM-Pan-Tilt-Tracking
 
 Navigate into the project:
 
