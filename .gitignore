@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environment
+yolo_env/
+venv/
+.env/
+
+# Model weights
+*.pt
+*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
